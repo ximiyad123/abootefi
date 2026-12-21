@@ -1,4 +1,4 @@
-# abootefi (untested, never compiled after the direct-boot rework)
+# abootefi
 Build (needs clang + lld): `make`
 
 ESP layout (every file in the root is optional if the partition or firmware provides it):
